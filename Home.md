@@ -1,1 +1,3 @@
-Welcome to the projeto-lp-2025-1 wiki!
+# Rust ‐ wiki do projeto (LP 2025.1)
+
+## 
