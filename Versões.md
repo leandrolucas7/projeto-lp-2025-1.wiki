@@ -1,4 +1,4 @@
-# 1.1 Versões
+# Versões
 
 * 1.0.0: Lançada em 2015
 
