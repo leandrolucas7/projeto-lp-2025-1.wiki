@@ -6,3 +6,4 @@
 
 * [Histórico da Linguagem](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Sobre-o-Rust-%E2%80%90-1)
 * [Versões](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Sobre-o-Rust-%E2%80%90-2)
+* [Paradigma](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Projeto-da-linguagem-%E2%80%90-1)
