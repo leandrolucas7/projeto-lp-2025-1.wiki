@@ -1,4 +1,4 @@
-## Versões do Rust 
+# Versões do Rust 
 
 **1.0.0 — Lançamento estável (2015)**
 * Data: 15 de maio de 2015
