@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Crabby](Home)
+* [Crabby](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki)
 
 **Sobre a Linguagem**
 
