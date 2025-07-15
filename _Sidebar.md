@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Crabby](Rust-‐-wiki-do-projeto-(LP-2025.1))
+* [Crabby](Home)
 
 **Sobre a Linguagem**
 
