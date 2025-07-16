@@ -12,6 +12,7 @@
 * [Usuário Característico](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Projeto-da-linguagem-%E2%80%90-3)
 * [Construtores e características](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Construtores-e-caracter%C3%ADsticas-da-linguagem)
 * [Avaliação da Linguagem](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Avalia%C3%A7%C3%A3o-da-Linguagem)
+* [Comparação com C](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Compara%C3%A7%C3%A3o)
 
 **Guia**
 
