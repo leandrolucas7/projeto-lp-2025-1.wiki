@@ -1,6 +1,6 @@
 # 🔄 Comparativo entre Rust e C
 
-Esta página apresenta uma comparação detalhada entre as linguagens de programação **Rust** e **C**, com base em critérios técnicos, de projeto, e de uso prático. Ambas são linguagens de sistemas, mas com filosofias diferentes: **C** privilegia controle absoluto e simplicidade; **Rust** busca segurança e modernidade.
+Ao comparar as linguagens de programação **Rust** e **C**, com base em critérios técnicos, de projeto, e de uso prático, entendemos que ambas são linguagens de sistemas, mas com filosofias diferentes: **C** privilegia controle absoluto e simplicidade; **Rust** busca segurança e modernidade.
 
 ---
 
