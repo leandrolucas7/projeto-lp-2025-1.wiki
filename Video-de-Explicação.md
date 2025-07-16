@@ -1,6 +1,6 @@
 
 
-[![Assista ao vídeo](https://drive.google.com/file/d/1ZfwEp_XDzDc8N__TpjyCu4KU-ULHXvuG/view)
+[![Assista ao vídeo]](https://drive.google.com/file/d/1ZfwEp_XDzDc8N__TpjyCu4KU-ULHXvuG/view)
 
 
 
