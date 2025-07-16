@@ -9,3 +9,4 @@
 * [Paradigma](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Projeto-da-linguagem-%E2%80%90-1)
 * [Domínio de aplicação](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Projeto-da-linguagem-%E2%80%90-2)
 * [Usuário Característico](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Projeto-da-linguagem-%E2%80%90-3)
+* [Construtores e características](https://github.com/leandrolucas7/projeto-lp-2025-1/wiki/Construtores-e-caracter%C3%ADsticas-da-linguagem)
